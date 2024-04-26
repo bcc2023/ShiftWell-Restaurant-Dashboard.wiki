@@ -95,18 +95,18 @@ Collaboration with industry experts and stakeholders ensured that all research a
 
 * **References**:
 
-https://www.predicthq.com/events/lstm-time-series-forecasting
-https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/iet-its.2016.0208
-https://www.kaggle.com/competitions/recruit-restaurant-visitor-forecasting
-http://www.weather.gov.sg/climate-historical-daily/
+- https://www.predicthq.com/events/lstm-time-series-forecasting
+- https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/iet-its.2016.0208
+- https://www.kaggle.com/competitions/recruit-restaurant-visitor-forecasting
+- http://www.weather.gov.sg/climate-historical-daily/
 - https://publicholidays.sg/2023-dates/
 - https://publicholidays.sg/2024-dates/
 - https://publicholidays.cn/2023-dates/
 - https://publicholidays.cn/2024-dates/
 - https://publicholidays.in/2023-dates/
 - https://publicholidays.in/2024-dates/
-https://developers.google.com/optimization
-https://or-tools.github.io/docs/pdoc/ortools.html
+- https://developers.google.com/optimization
+- https://or-tools.github.io/docs/pdoc/ortools.html
 
 ***
 
