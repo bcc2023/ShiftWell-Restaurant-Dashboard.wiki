@@ -79,7 +79,7 @@ Backend:
 
 3. Ju Xue works on the time series prediction model for visitor counts, including weather scraping, data processing, model building and tuning.
 
-4. Sicheng works on ...
+4. Sicheng works on docker containerization
 
 ***
 
