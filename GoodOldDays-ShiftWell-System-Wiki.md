@@ -97,6 +97,11 @@ The analysis of the data from the Hot Pepper Gourmet (hpg) site reveals a consis
 
 Similarly, the analysis of data from the AirREGI/Restaurant Board (air) site demonstrates a consistent pattern of visitor volume, with peaks during lunch and dinner times. Additionally, it reveals that Fridays and weekends are the busiest days, while Mondays and Tuesdays have the lowest median daily visitor counts. December emerges as the month with the highest restaurant visits, and there is consistent activity during the spring season.
 
+![hpg1](https://github.com/bcc2023/ShiftWell-Restaurant-Dashboard/assets/103088135/1d5c3d72-c1e9-47a9-a49c-6289b295fcd3)
+![hpg2](https://github.com/bcc2023/ShiftWell-Restaurant-Dashboard/assets/103088135/8955cbb5-70a5-48ca-b840-3fb8054d86e4)
+![air3](https://github.com/bcc2023/ShiftWell-Restaurant-Dashboard/assets/103088135/0345b26c-e64c-48d0-9391-350a5deaf425)
+![air4](https://github.com/bcc2023/ShiftWell-Restaurant-Dashboard/assets/103088135/681ca627-c776-4124-8dc5-527512b8ac79)
+
 For synthetic data generation, we designed a prompt to outline the process of generating synthetic data that conforms to specified criteria. Key elements include defining the time frame for data generation, structuring the data frame, and incorporating contextual factors such as public holidays and visitor patterns observed in previous stages. To ensure realism, lower and upper bounds for visitor counts during public holidays and regular days are set.
 
 The generation process utilizes the g4f library, enabling text generation via various GPT models. Data is generated incrementally to prevent loss due to connection errors, and random integers from [-10, 10] are added to each day's synthesized visitor count to reduce potential bias.
