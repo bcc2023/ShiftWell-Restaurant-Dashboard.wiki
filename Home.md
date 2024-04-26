@@ -61,23 +61,25 @@ Both Backend and Frontend: Integration of the frontend and backend. Deploy syste
 
 * **Task Allocation**
 
-Frontend: 
+* Frontend: 
 
-Cao Han works on api building and employee 
+1. Cao Han works on api building and employee 
 
-Beichen works on css and Demand Forecast page
+2. Beichen works on css and Demand Forecast page
 
-Boyu works on Dashboard page
+3. Boyu works on Dashboard page
 
-Jiamin works on Recommended Schedule page
+4. Jiamin works on Recommended Schedule page
 
 Backend: 
 
-Feiyang works on exploratory data analysis, synthetic data generation, api building, and docker containerization
+1. Feiyang works on exploratory data analysis, synthetic data generation, api building, and docker containerization
 
-Yanyan works on the model of schedule generators, cleaning and scraping of weather data for prediction.
+2. Yanyan works on the model of schedule generators, cleaning and scraping of weather data for prediction.
 
-Ju Xue works on the time series prediction model for visitor counts, including weather scraping, data processing, model building and tuning.
+3. Ju Xue works on the time series prediction model for visitor counts, including weather scraping, data processing, model building and tuning.
+
+4. Sicheng works on ...
 
 ***
 
