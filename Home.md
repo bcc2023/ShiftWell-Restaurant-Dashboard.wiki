@@ -61,7 +61,7 @@ Both Backend and Frontend: Integration of the frontend and backend. Deploy syste
 
 * **Task Allocation**
 
-* Frontend: 
+Frontend: 
 
 1. Cao Han works on api building and employee 
 
@@ -92,7 +92,8 @@ Advanced predictive analytics tools were utilized to process and analyze large d
 
 * **Collaborative Research Approach**:
 Collaboration with industry experts and stakeholders ensured that all research activities were aligned with real operational needs and challenges. Regular feedback sessions helped refine the data models and analytics, ensuring their relevance and accuracy in a dynamic business environment.
-Possible references:
+
+* References:
 https://www.predicthq.com/events/lstm-time-series-forecasting
 https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/iet-its.2016.0208
 https://www.kaggle.com/competitions/recruit-restaurant-visitor-forecasting
