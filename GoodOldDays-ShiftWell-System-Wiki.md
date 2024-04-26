@@ -91,6 +91,18 @@ Advanced predictive analytics tools were utilized to process and analyze large d
 * **Collaborative Research Approach**:
 Collaboration with industry experts and stakeholders ensured that all research activities were aligned with real operational needs and challenges. Regular feedback sessions helped refine the data models and analytics, ensuring their relevance and accuracy in a dynamic business environment.
 
+Due to incomplete data within our project dataset, we have supplemented our analysis by incorporating additional data from external sources. Utilizing the dataset provided for the Kaggle competition 'Recruit Restaurant Visitor Forecasting', we aim to uncover underlying patterns and gaininsights from visitor count data, thus construct a synthetic dataset that simulates the scenario for the GoodOldDays restaurant. The data originates from two distinct sources: Hot Pepper Gourmet (hpg) and AirREGI/Restaurant Board (air). We conducted separate analyses for each site to identify and extract patterns most relevant to our application.
+
+The analysis of the data from the Hot Pepper Gourmet (hpg) site reveals a consistent pattern of visitor volume over time, with notable spikes, particularly in December 2016. Hourly analysis shows two distinct peaks corresponding to lunchtime (12 PM) and dinnertime (6-7 PM).
+
+Similarly, the analysis of data from the AirREGI/Restaurant Board (air) site demonstrates a consistent pattern of visitor volume, with peaks during lunch and dinner times. Additionally, it reveals that Fridays and weekends are the busiest days, while Mondays and Tuesdays have the lowest median daily visitor counts. December emerges as the month with the highest restaurant visits, and there is consistent activity during the spring season.
+
+For synthetic data generation, we designed a prompt to outline the process of generating synthetic data that conforms to specified criteria. Key elements include defining the time frame for data generation, structuring the data frame, and incorporating contextual factors such as public holidays and visitor patterns observed in previous stages. To ensure realism, lower and upper bounds for visitor counts during public holidays and regular days are set.
+
+The generation process utilizes the g4f library, enabling text generation via various GPT models. Data is generated incrementally to prevent loss due to connection errors, and random integers from [-10, 10] are added to each day's synthesized visitor count to reduce potential bias.
+
+In the `synthetic_visit_hourly_data.csv file`, it's assumed that the restaurant operates from 10AM to 10PM daily, with higher visitor counts expected between 6PM and 8PM due to events. Hourly visitor counts are simulated by adding two skewed normal distributions to each day, reflecting the observed pattern of two peak hours per day as identified in the External Data Exploration stage.
+
 * **References**:
 
 - https://www.predicthq.com/events/lstm-time-series-forecasting
