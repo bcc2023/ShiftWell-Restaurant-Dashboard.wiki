@@ -1,6 +1,4 @@
 
-## GoodOldDays ShiftWell System Wiki
-
 ### Project Understanding
 
 * **Overview**:
